@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.351ea1e2.css",
-    "main.js": "/static/js/main.87d4edf3.js",
+    "main.css": "/static/css/main.d89f6968.css",
+    "main.js": "/static/js/main.95d91746.js",
     "static/js/453.1407b060.chunk.js": "/static/js/453.1407b060.chunk.js",
     "static/media/drift.mp4": "/static/media/drift.44f91e49397b646d92b0.mp4",
     "static/media/metafrontier.mp4": "/static/media/metafrontier.0e9f66c0b89e916b69e3.mp4",
@@ -30,12 +30,12 @@
     "static/media/jira.svg": "/static/media/jira.52f97a383f99af302f25.svg",
     "static/media/azure.svg": "/static/media/azure.0ef2db450870e5f630ca.svg",
     "static/media/firebase.svg": "/static/media/firebase.16d93957c192ad99a809.svg",
-    "main.351ea1e2.css.map": "/static/css/main.351ea1e2.css.map",
-    "main.87d4edf3.js.map": "/static/js/main.87d4edf3.js.map",
+    "main.d89f6968.css.map": "/static/css/main.d89f6968.css.map",
+    "main.95d91746.js.map": "/static/js/main.95d91746.js.map",
     "453.1407b060.chunk.js.map": "/static/js/453.1407b060.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.351ea1e2.css",
-    "static/js/main.87d4edf3.js"
+    "static/css/main.d89f6968.css",
+    "static/js/main.95d91746.js"
   ]
 }
