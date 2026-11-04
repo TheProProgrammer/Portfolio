@@ -204,7 +204,8 @@ const projects = [
     description: "High-speed drifting with car customisation and race maps on Google Play.",
     thumbnail: require("./assets/projects/drift.png"),
     trailer: require("./assets/projects/drift.mp4"),
-    link: "https://play.google.com/store/apps/details?id=com.MHFLStudios.DriftLegends&hl=fr",
+    link: "",
+    discontinued: true,
     tags: ["Unity", "Racing", "Mobile"],
   },
   {
@@ -212,21 +213,24 @@ const projects = [
     description: "Merge similar fruits, chase the watermelon, and keep the score climbing.",
     thumbnail: require("./assets/projects/fruit1.jpg"),
     trailer: require("./assets/projects/fruit1.mp4"),
-    link: "https://play.google.com/store/apps/details?id=com.MHFLStudios.FruitSlice&hl=en",
+    link: "",
+    discontinued: true,
     tags: ["Unity", "Puzzle", "Mobile"],
   },
   {
     title: "Mega Merge Fruit",
     description: "Connect and pop similar fruits for record-breaking merge scores.",
     thumbnail: require("./assets/projects/fruit2.jpg"),
-    link: "https://play.google.com/store/apps/details?id=com.MHFLStudios.StickyFruits&hl=en_US",
+    link: "",
+    discontinued: true,
     tags: ["Unity", "Puzzle", "Mobile"],
   },
   {
     title: "Shape Blast | Number Game",
     description: "Logic and gravity — shoot shapes down before they reach the top.",
     thumbnail: require("./assets/projects/numbergame.jpg"),
-    link: "https://play.google.com/store/apps/details?id=com.MHFLStudios.NumberGame&hl=en_US",
+    link: "",
+    discontinued: true,
     tags: ["Unity", "Puzzle", "Mobile"],
   },
   {
@@ -462,9 +466,13 @@ function ProjectCard({ project, featured, index }) {
             ))}
           </ul>
         )}
-        <span className="project-cta">
-          {project.link ? "Open project" : "Confidential"}
-        </span>
+        {project.link ? (
+          <span className="project-cta">Open project</span>
+        ) : project.discontinued ? (
+          <span className="project-cta muted">Discontinued</span>
+        ) : project.confidential ? (
+          <span className="project-cta muted">Confidential</span>
+        ) : null}
       </div>
     </article>
   );

@@ -393,11 +393,16 @@ main {
   transition: transform 0.2s ease;
 }
 
-.project-tile.clickable:hover .project-cta {
+.project-cta.muted {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.project-tile.clickable:hover .project-cta:not(.muted) {
   transform: translateX(4px);
 }
 
-.project-tile.clickable:hover .project-cta::after {
+.project-tile.clickable:hover .project-cta:not(.muted)::after {
   content: " →";
 }
 
