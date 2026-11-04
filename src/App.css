@@ -9,11 +9,13 @@
   font-family: 'Montserrat', sans-serif;
   padding-left: 20%;
   padding-right: 20%;
+  padding-bottom: 10vh;
   align-items: horizontal;
   background-color: #101112;
   display: flex;
   flex-direction: row;
-  height: 500vh;
+  min-height: 100vh;
+  height: auto;
 
   .left-section {
     width: 33%;

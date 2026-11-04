@@ -5,53 +5,70 @@ import { useState, useRef, useEffect } from "react";
 
 const experiences = [
   {
-    company: "Hayaland Inc.",
-    position: "Game Developer",
-    toolsAndTech: ["Unity 3D"],
-    image: require("./assets/hayaland.jpeg"),
-    duration: "September 2024 - Current",
-    description: ["Transformed client ideas into working features.",
-      "Developed core and supporting game mechanics.",
-      "Worked remotely with a dynamic team."],
+    company: "ElevioBiz",
+    position: "Solutions Architect & Software Engineer",
+    toolsAndTech: ["VR", "Android", "Web", "n8n", "Voice AI"],
+    image: require("./assets/eleviobiz.webp"),
+    duration: "September 2025 - Current",
+    description: [
+      "Built a connected <b>VR, Android, and Web</b> ecosystem to stream and analyse eye-movement metrics for clinical brain concussion analysis.",
+      "Deployed conversational <b>Voice AI agents</b> to automate medical appointment booking with context-aware scheduling pipelines.",
+      "Architected end-to-end automation workflows via <b>n8n</b>, integrating medical EMR APIs and backend systems.",
+      "Designed and optimised scalable cross-platform systems from initial design to production-ready deployment.",
+    ],
   },
   {
-    company: "Texinity Pvt. Ltd.",
+    company: "Hayaland Inc.",
+    position: "Game Developer",
+    toolsAndTech: ["Unity 3D", "PlayFab", "Photon", "Blockchain"],
+    image: require("./assets/hayaland.jpeg"),
+    duration: "September 2024 - Current",
+    description: [
+      "Designed and built core gameplay, combat, progression, UI, and scene flow for a production <b>mobile blockchain tower-defence</b> title.",
+      "Implemented dozens of unique units with animation pipelines, attributes, abilities, status effects, and data-driven balancing.",
+      "Built meta loops including <b>gacha</b>, collectable upgrades, missions, currencies, energy, player levelling, and in-app purchases.",
+      "Integrated authentication, cloud saves, virtual economy, competitive leaderboards, <b>Phantom Crypto wallet</b>, and third-party APIs.",
+      "Delivered <b>150+ C# modules</b> with async cloud I/O, persistent player state, localisation-ready UI, and mobile store compliance.",
+    ],
+  },
+  {
+    company: "Texinity SMC Pvt. Ltd.",
     position: "Contractual Game Developer",
     toolsAndTech: ["Unity 3D", "Blender"],
     image: require("./assets/texinity.jpg"),
-    duration: "April 2024 - June 2024",
+    duration: "April 2024 - May 2024",
     description: [
       "Developed a <b>story-mode simulation game</b> using Unity.",
       "Designed and developed <b>6+ levels</b> along with their UI, environment and the core game loop.",
       "Integrated <b>proprietary hardware</b> within the Game.",
-      "Integrated an <b>AI assistant</b> and numerous other third-party SDKs.",
+      "Integrated an <b>AI voice assistant</b> and numerous other third-party SDKs.",
       "Debugged and revised features numerous times to exactly fit the client's needs.",
     ],
   },
   {
-    company: "MHFL Studios",
-    position: "Senior Game Developer",
+    company: "M.H.F.L Studios",
+    position: "Lead Game Developer",
     image: require("./assets/mhfl.jpg"),
     toolsAndTech: ["Unity 3D", "Blender"],
     duration: "August 2023 - September 2024",
     description: [
-      "Led development as <b>Senior Game Developer</b>.",
-      "Utilized remote collaboration tools, implementing a seamless remote work experience.",
-      "Orchestrated successful cooperation among developers, artists, and marketers to achieve successful projects.",
-      "Mastered the art of <b>leading the development team</b>, exceeding module development schedules.",
-      "Reverse-engineered and modified some open-source codebases to fit our project's specific needs.",
+      "Led the development team, adhering to project deadlines.",
+      "Solely developed <b>core game mechanics</b>.",
+      "Utilised remote collaboration tools, implementing a seamless remote work experience.",
+      "Collaborated with artists and marketers to complete successful projects while leading the development team.",
+      "Achieved <b>~45,000 combined downloads</b> with an average rating of <b>4.2 stars</b>.",
     ],
   },
   {
     company: "Simp Studios",
-    position: "Director | Lead Software Engineer",
+    position: "Founder | Lead Software Engineer",
     image: require("./assets/simpstudios.png"),
     toolsAndTech: ["Unity 3D", "Blender", "Android"],
     duration: "Sept 2018 - Current",
     description: [
-      "Established and directed my own Apps & Games Studio.",
-      "Designed, Developed, Tested and Published functional Games and Apps for the Google Play Store.",
-      "Achieved a total of <b>~11,300 downloads</b> across <b>~172 different countries</b> and territories.",
+      "Designed, developed, tested and published numerous Games and Apps for the Google Play Store.",
+      "Achieved <b>~11,300 active downloads</b> across <b>~172 different countries</b> and territories.",
+      "Maintained an average of <b>~4.75-star reviews</b>, signifying user satisfaction.",
     ],
   },
   {
@@ -107,9 +124,21 @@ const socialLinks = [
   },
 ];
 
+const CAREER_START = new Date(2017, 0, 1); // The Pro Programmer start (Jan 2017)
+
+function getYearsOfExperience() {
+  const now = new Date();
+  let years = now.getFullYear() - CAREER_START.getFullYear();
+  const hasHadAnniversary =
+    now.getMonth() > CAREER_START.getMonth() ||
+    (now.getMonth() === CAREER_START.getMonth() && now.getDate() >= CAREER_START.getDate());
+  if (!hasHadAnniversary) years -= 1;
+  return `${Math.max(years, 0)}+`;
+}
+
 const stats = [
   {
-    amount: "6+",
+    amount: getYearsOfExperience(),
     description: "Years of Experience",
   },
   {
@@ -124,36 +153,63 @@ const stats = [
 
 const skills = [
   {
-    category: "Tools",
+    category: "Languages",
     chips: [
-      { name: "Unity3D", classname: "fa-brands fa-unity" },
-      { name: "Blender", classname: "blender" },
-      { name: "Unreal Engine", classname: "unreal" }
+      { name: "C#", classname: "fa-solid fa-code" },
+      { name: "Java", classname: "fa-brands fa-java" },
+      { name: "C++", classname: "fa-solid fa-code" },
+      { name: "C", classname: "fa-solid fa-code" },
+      { name: "JavaScript", classname: "fa-brands fa-js" },
+      { name: "Python", classname: "fa-brands fa-python" },
     ]
   },
   {
-    category: "Version Control & Management",
+    category: "Tools & Platforms",
     chips: [
+      { name: "Unity3D", classname: "fa-brands fa-unity" },
+      { name: "Unreal Engine", classname: "unreal" },
+      { name: "Blender", classname: "blender" },
       { name: "GitHub", classname: "fa-brands fa-github" },
       { name: "Jira", classname: "jira" },
-      { name: "Trello", classname: "fa-brands fa-trello" }
+      { name: "n8n", classname: "fa-solid fa-diagram-project" },
+      { name: "Android", classname: "fa-brands fa-android" },
+      { name: "iOS", classname: "fa-brands fa-apple" },
+      { name: "Web", classname: "fa-solid fa-globe" },
     ]
   },
   {
     category: "Frameworks",
     chips: [
+      { name: "Unity Cloud SDK", classname: "fa-brands fa-unity" },
+      { name: "Photon", classname: "photon" },
       { name: "Firebase", classname: "firebase" },
       { name: "AdMob", classname: "admob" },
       { name: "Amazon Web Services", classname: "fa-brands fa-aws" },
-      { name: "Photon", classname: "photon" },
       { name: "Azure PlayFab", classname: "azure" },
-      { name: "Play Store API", classname: "fa-brands fa-google-play" },
       { name: "Play Games API", classname: "games" },
       { name: "VR SDK", classname: "vr" },
       { name: "AR SDK", classname: "ar" },
+      { name: "REST / EMR APIs", classname: "fa-solid fa-server" },
+    ]
+  },
+  {
+    category: "Specialisations",
+    chips: [
+      { name: "HIPAA Compliance", classname: "fa-solid fa-shield-halved" },
+      { name: "Voice AI Agents", classname: "fa-solid fa-microphone" },
+      { name: "Blockchain / Crypto Wallets", classname: "fa-brands fa-bitcoin" },
+      { name: "Agile Leadership", classname: "fa-solid fa-users" },
+      { name: "Data-Driven Design", classname: "fa-solid fa-chart-line" },
     ]
   }
 ];
+
+const education = {
+  degree: "Bachelor of Science in Computer Science (BS.CS)",
+  school: "COMSATS University Islamabad",
+  location: "Islamabad, Pakistan",
+  duration: "Fall 2021 - Spring 2025",
+};
 
 const projects = [
   {
@@ -268,6 +324,7 @@ function App() {
         <Intro />
         <Projects />
         <ExperienceList />
+        <Education />
         <Skills />
         <Recommendations />
       </div>
@@ -320,7 +377,7 @@ function ExperienceList() {
       <div className="title">Work Experience:</div>
       {experiences.map((exp, index) => (
         <div
-          className={`experience-card ${index === 0 ? "highlighted" : ""}`}
+          className={`experience-card ${index <= 1 ? "highlighted" : ""}`}
           key={index}>
 
           <img src={exp.image} alt={exp.company} className="experience-image" />
@@ -347,6 +404,21 @@ function ExperienceList() {
     </div>
   );
 }
+function Education() {
+  return (
+    <div className="experience-container">
+      <div className="title">Education:</div>
+      <div className="experience-card">
+        <img src={require("./assets/comsats.png")} alt={education.school} className="experience-image" />
+        <div className="experience-info">
+          <h3 className="company">{education.degree}</h3>
+          <p className="position">{education.school} · {education.location}</p>
+          <p className="duration">{education.duration}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
 function Skills() {
   return (
     <div class="skills">
@@ -354,12 +426,12 @@ function Skills() {
         Skillset:
       </div>
       {skills.map((skillCategory, index) => (
-        <div class="skillCategory">
+        <div class="skillCategory" key={index}>
           {skillCategory.category}:
           <div class="chipsList">
             {
-              skillCategory.chips.map((skill, index) => (
-                <span class="categoryChip">
+              skillCategory.chips.map((skill, skillIndex) => (
+                <span class="categoryChip" key={skillIndex}>
                   <i className={skill.classname} style={{ color: "#ffffff" }}></i>
                   <div class="skillName">
                     {skill.name}
