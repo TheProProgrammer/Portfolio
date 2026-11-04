@@ -563,12 +563,42 @@ function Skills() {
   );
 }
 
+function RecommendationCard({ rec, onOpen }) {
+  return (
+    <article
+      className="rec-card"
+      role="link"
+      tabIndex={0}
+      onClick={onOpen}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") onOpen();
+      }}
+    >
+      <div className="rec-card-top">
+        <h3>{rec.name}</h3>
+        <p className="rec-position">{rec.position}</p>
+        <p className="rec-meta">
+          <span>{rec.date}</span>
+          <span aria-hidden="true"> · </span>
+          <span>{rec.relation}</span>
+        </p>
+      </div>
+      <p className="rec-text">“{rec.text}”</p>
+      <span className="rec-link">View on LinkedIn →</span>
+    </article>
+  );
+}
+
 function Recommendations() {
   const openLinkedIn = () => {
     window.open(LINKEDIN_RECOMMENDATIONS, "_blank", "noopener,noreferrer");
   };
 
-  const loopedRecommendations = [...recommendations, ...recommendations];
+  const loopedForward = [...recommendations, ...recommendations];
+  const loopedReverse = [
+    ...[...recommendations].reverse(),
+    ...[...recommendations].reverse(),
+  ];
 
   return (
     <section className="section recommendations">
@@ -576,32 +606,28 @@ function Recommendations() {
         <h2>Recommendations</h2>
         <p>Notes from people I’ve built with.</p>
       </div>
-      <div className="rec-marquee">
-        <div className="rec-track">
-          {loopedRecommendations.map((rec, index) => (
-            <article
-              className="rec-card"
-              key={`${rec.name}-${index}`}
-              role="link"
-              tabIndex={0}
-              onClick={openLinkedIn}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") openLinkedIn();
-              }}
-            >
-              <div className="rec-card-top">
-                <h3>{rec.name}</h3>
-                <p className="rec-position">{rec.position}</p>
-                <p className="rec-meta">
-                  <span>{rec.date}</span>
-                  <span aria-hidden="true"> · </span>
-                  <span>{rec.relation}</span>
-                </p>
-              </div>
-              <p className="rec-text">“{rec.text}”</p>
-              <span className="rec-link">View on LinkedIn →</span>
-            </article>
-          ))}
+      <div className="rec-marquee-stack">
+        <div className="rec-marquee">
+          <div className="rec-track">
+            {loopedForward.map((rec, index) => (
+              <RecommendationCard
+                key={`${rec.name}-fwd-${index}`}
+                rec={rec}
+                onOpen={openLinkedIn}
+              />
+            ))}
+          </div>
+        </div>
+        <div className="rec-marquee">
+          <div className="rec-track rec-track-reverse">
+            {loopedReverse.map((rec, index) => (
+              <RecommendationCard
+                key={`${rec.name}-rev-${index}`}
+                rec={rec}
+                onOpen={openLinkedIn}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>

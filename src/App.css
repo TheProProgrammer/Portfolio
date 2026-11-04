@@ -558,6 +558,12 @@ main {
 .skill-chip .blender { background-image: url("./assets/icons/blender.svg"); }
 
 /* ---------- Recommendations ---------- */
+.rec-marquee-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .rec-marquee {
   overflow: hidden;
   width: 100vw;
@@ -571,6 +577,10 @@ main {
   gap: 1rem;
   animation: recMarquee 82.5s linear infinite;
   will-change: transform;
+}
+
+.rec-track-reverse {
+  animation-name: recMarqueeReverse;
 }
 
 .rec-marquee:hover .rec-track,
@@ -651,6 +661,15 @@ main {
   }
   to {
     transform: translateX(-50%);
+  }
+}
+
+@keyframes recMarqueeReverse {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
   }
 }
 
