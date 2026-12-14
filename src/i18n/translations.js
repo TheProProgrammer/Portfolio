@@ -29,6 +29,12 @@ export const translations = {
             "Production mobile blockchain tower-defence — units, meta loops, cloud economy, and wallet flows.",
           tags: ["Unity", "Blockchain", "Live Economy"],
         },
+        exeArena: {
+          title: "EXE Arena",
+          description:
+            "Real-time competitive card action — decks, avatars, and ranked battles where every second is a decision.",
+          tags: ["Real-time", "Cards", "Competitive"],
+        },
         drift: {
           title: "Drift Racing Legends",
           description: "High-speed drifting with car customisation and race maps on Google Play.",
@@ -247,6 +253,12 @@ export const translations = {
           description:
             "本番向けモバイル・ブロックチェーンタワーディフェンス。ユニット、メタループ、クラウド経済、ウォレット連携。",
           tags: ["Unity", "Blockchain", "Live Economy"],
+        },
+        exeArena: {
+          title: "EXE Arena",
+          description:
+            "リアルタイム対戦のカードアクション。デッキ構築、アバター、一瞬の判断が勝敗を分けるランクバトル。",
+          tags: ["Real-time", "Cards", "Competitive"],
         },
         drift: {
           title: "Drift Racing Legends",

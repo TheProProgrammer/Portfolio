@@ -42,6 +42,12 @@ const projectMeta = [
     link: "https://x.com/xmeta_frontier",
   },
   {
+    id: "exeArena",
+    thumbnail: require("./assets/projects/exearena.jpg"),
+    trailer: require("./assets/projects/EXEArena.mp4"),
+    link: "https://exearena.com/en",
+  },
+  {
     id: "drift",
     thumbnail: require("./assets/projects/drift.png"),
     trailer: require("./assets/projects/drift.mp4"),
