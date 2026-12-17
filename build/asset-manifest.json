@@ -1,10 +1,11 @@
 {
   "files": {
     "main.css": "/static/css/main.d89f6968.css",
-    "main.js": "/static/js/main.95d91746.js",
+    "main.js": "/static/js/main.4e033be4.js",
     "static/js/453.1407b060.chunk.js": "/static/js/453.1407b060.chunk.js",
     "static/media/drift.mp4": "/static/media/drift.44f91e49397b646d92b0.mp4",
     "static/media/metafrontier.mp4": "/static/media/metafrontier.0e9f66c0b89e916b69e3.mp4",
+    "static/media/EXEArena.mp4": "/static/media/EXEArena.61b75d2e54a50689b2d4.mp4",
     "static/media/drift.png": "/static/media/drift.895a9e82153d21c40835.png",
     "static/media/fruit1.mp4": "/static/media/fruit1.061061b5664f7c9057e6.mp4",
     "static/media/me.jpg": "/static/media/me.e3c18a523295e375bf33.jpg",
@@ -15,6 +16,7 @@
     "static/media/numbergame.jpg": "/static/media/numbergame.61d8c66bc4748ec27170.jpg",
     "static/media/confidential.jpg": "/static/media/confidential.a80175c4da76f4064822.jpg",
     "static/media/fruit1.jpg": "/static/media/fruit1.976b2885aae6beb5793e.jpg",
+    "static/media/exearena.jpg": "/static/media/exearena.a612998db5e773ed2747.jpg",
     "static/media/eleviobiz.webp": "/static/media/eleviobiz.ed8e26a9e5b7dbc486c3.webp",
     "static/media/simpstudios.png": "/static/media/simpstudios.a1c24316c5085b922315.png",
     "static/media/theproprogrammer.png": "/static/media/theproprogrammer.768c10d46401198f0df8.png",
@@ -31,11 +33,11 @@
     "static/media/azure.svg": "/static/media/azure.0ef2db450870e5f630ca.svg",
     "static/media/firebase.svg": "/static/media/firebase.16d93957c192ad99a809.svg",
     "main.d89f6968.css.map": "/static/css/main.d89f6968.css.map",
-    "main.95d91746.js.map": "/static/js/main.95d91746.js.map",
+    "main.4e033be4.js.map": "/static/js/main.4e033be4.js.map",
     "453.1407b060.chunk.js.map": "/static/js/453.1407b060.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.d89f6968.css",
-    "static/js/main.95d91746.js"
+    "static/js/main.4e033be4.js"
   ]
 }
