@@ -51,8 +51,7 @@ const projectMeta = [
     id: "drift",
     thumbnail: require("./assets/projects/drift.png"),
     trailer: require("./assets/projects/drift.mp4"),
-    link: "",
-    discontinued: true,
+    link: "https://play.google.com/store/apps/details?id=com.MHFLStudios.DriftLegends&hl=en_US",
   },
   {
     id: "fruitSlice",
