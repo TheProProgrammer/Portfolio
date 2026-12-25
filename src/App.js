@@ -69,8 +69,7 @@ const projectMeta = [
   {
     id: "shapeBlast",
     thumbnail: require("./assets/projects/numbergame.jpg"),
-    link: "",
-    discontinued: true,
+    link: "https://play.google.com/store/apps/details?id=com.MHFLStudios.NumberGame&hl=en_US",
   },
   {
     id: "escubar",
